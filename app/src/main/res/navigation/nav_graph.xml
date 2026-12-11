@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.uteq.software.myapplicationdel.HomeFragment"
+        android:label="Inicio" />
+    <fragment android:id="@+id/clientesFragment"
+        android:name="com.uteq.software.myapplicationdel.ClientesFragment"
+        android:label="Clientes">
+        <action android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+    <fragment android:id="@+id/productosFragment"
+        android:name="com.uteq.software.myapplicationdel.ProductosFragment"
+        android:label="Productos" />
+    <fragment android:id="@+id/detalleFragment"
+        android:name="com.uteq.software.myapplicationdel.detalleFragment"
+        android:label="Detalle del cliente" />
+
+</navigation>
